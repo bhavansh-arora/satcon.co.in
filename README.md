@@ -70,5 +70,5 @@ Please confirm or supply:
 7. **Gallery captions**: check each photo's title and caption in `src/work.json`, and send project names, clients or locations if they can be shown.
 8. **Clients**: confirm the spellings in `src/clients.json`, and the full names behind the two fragments. Larger logo files (SVG or 400 px+) would allow a logo wall.
 8a. **Directors / team, testimonials and certifications**: none were invented. Send real ones to add a proof section.
-9. **Domain**: the site is served at `https://satconengineers.com` (the `CNAME` file GitHub added). `siteUrl` in `site.json` matches it, so canonical links, the sitemap and share previews point there.
+9. **Domain**: the site is served at `https://satcon.co.in` (the `CNAME` file). `siteUrl` in `site.json` matches it, so canonical links, the sitemap and share previews point there.
 10. **Marketing email**: the card's marketing@satcon.co.in is on the old domain, so it is hidden (`email2` is empty in `site.json`). Fill `email2` in again with a working address, e.g. one on satconengineers.com, to show it on the contact page and footer.
